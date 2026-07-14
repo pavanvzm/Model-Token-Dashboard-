@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-inter: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: #ffffff;
+  background: #0a0a12;
+  font-family: var(--font-inter);
+}
+
+/* Glassmorphism utilities */
+.glass {
+  background: rgba(18, 18, 31, 0.5);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-strong {
+  background: rgba(18, 18, 31, 0.8);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* Neon glow effects */
+.neon-primary {
+  box-shadow: 0 0 10px rgba(0, 243, 255, 0.5),
+              0 0 20px rgba(0, 243, 255, 0.3),
+              0 0 30px rgba(0, 243, 255, 0.1);
+}
+
+.neon-secondary {
+  box-shadow: 0 0 10px rgba(188, 19, 254, 0.5),
+              0 0 20px rgba(188, 19, 254, 0.3),
+              0 0 30px rgba(188, 19, 254, 0.1);
+}
+
+.neon-accent {
+  box-shadow: 0 0 10px rgba(10, 255, 96, 0.5),
+              0 0 20px rgba(10, 255, 96, 0.3),
+              0 0 30px rgba(10, 255, 96, 0.1);
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #12121f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2d2d44;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3d3d5c;
+}
+
+/* Selection */
+::selection {
+  background: rgba(0, 243, 255, 0.3);
+  color: #ffffff;
+}
+
+/* Animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #00f3ff, #bc13fe, #0aff60);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
