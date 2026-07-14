@@ -10,6 +10,7 @@
 
 - **🔐 Zero-Knowledge Security**: AES-256-GCM encryption, API keys never visible in plaintext
 - **🎨 Cyber-Minimalist UI**: Neon glass theme with deep space aesthetics
+- **📸 Visual Preview**: [See Dashboard Mockups](docs/assets/DASHBOARD_PREVIEW.md)
 - **📊 Real-Time Analytics**: Live token usage tracking with predictive forecasts
 - **👥 Role-Based Access**: Admin, User, and Viewer roles with granular permissions
 - **🚀 Multi-Provider Support**: OpenAI, Anthropic, Google Gemini, Azure, AWS Bedrock
